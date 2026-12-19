@@ -1,0 +1,2 @@
+pillow>=9.0
+winrt>=1.0 ; sys_platform == "win32"

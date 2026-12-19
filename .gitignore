@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+config.ini
+ads_loop.log
+claimed_days.json
+汽水音乐看视频领奖励.exe
